@@ -5,4 +5,5 @@ boto3
 google-cloud-language==2.11.1
 python-dotenv
 PyPDF2
+pdfminer.six==20221105
 numpy
