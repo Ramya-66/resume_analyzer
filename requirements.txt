@@ -1,0 +1,7 @@
+Flask==2.3.2
+boto3==1.28.0
+google-cloud-language==3.8.1
+pdfminer.six==20221105
+spacy==3.6.0
+python-dotenv==1.0.0
+gunicorn==20.1.0

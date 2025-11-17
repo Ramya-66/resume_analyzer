@@ -1,0 +1,14 @@
+{
+  "Data Scientist": {
+    "skills": ["python", "pandas", "numpy", "machine learning", "sql", "tensorflow", "pytorch"]
+  },
+  "Backend Engineer": {
+    "skills": ["java", "python", "node", "rest", "sql", "docker", "kubernetes"]
+  },
+  "Frontend Engineer": {
+    "skills": ["javascript", "react", "angular", "html", "css"]
+  },
+  "DevOps Engineer": {
+    "skills": ["aws", "docker", "kubernetes", "linux", "ci/cd", "terraform"]
+  }
+}

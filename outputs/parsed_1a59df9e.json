@@ -1,0 +1,112 @@
+{
+  "id": "1a59df9e",
+  "filename": "1a59df9e__Minimalist_White_and_Grey_Professional_Resume.pdf",
+  "text_snippet": "OWOLIVIA WILSONMARKETING MANAGER CONTACT+123-456-7890hello@reallygreatsite.com123 Anywhere St., Any Citywww.reallygreatsite.comBORCELLE UNIVERSITYMaster of Business Management2029 - 20302025 - 2029 BORCELLE UNIVERSITYBachelor of Business ManagementGPA: 3.8 / 4.0EDUCATIONSKILLSProject ManagementPublic RelationsTeamworkTime ManagementLeadershipEffective CommunicationCritical ThinkingEnglish: FluentFrench: FluentGerman: BasicsSpanish: IntermediateLANGUAGESPROFILE SUMMARYExperienced and results-driven Marketing Manager with a proven trackrecord in developing and executing successful marketing strategies. Iam seeking a challenging role where I can contribute my skills instrategic planning, team leadership, and creative problem-solving toachieve business objectives.WORK EXPERIENCE2030 - PRESENTBorcelle StudioMarketing Manager & Specialist  2025 -  2029 Fauget StudioMarketing Manager & Specialist  2024 - 2025 Studio Shodwe Marketing Manager & Specialist Led the development and implementation of comprehensivemarketing strategies that resulted in a 20% increase in brandvisibility and a 15% growth in sales within the first year.Successfully launched and managed multiple cross-channelcampaigns, including digital marketing, social media, andtraditional advertising, resulting in improved customer acquisitionand retention rates.Conducted market research to identify emerging trends andconsumer preferences, providing valuable insights for productdevelopment and positioning.Oversaw the creation of engaging content for various platforms,collaborating with internal teams and external agencies to ensurebrand consistency and relevance.Developed and executed targeted marketing campaigns, resultingin a 25% increase in lead generation.Implemented SEO strategies that improved website traffic by 30%,enhancing online visibility and positioning the company.Collaborated with sales teams to create effective sales collateral,presentations, and promotional materials.\f",
+  "entities": [
+    {
+      "name": "Business Management2029 - 20302025 - 2029",
+      "label": "ORG"
+    },
+    {
+      "name": "3.8 / 4.0EDUCATIONSKILLSProject",
+      "label": "CARDINAL"
+    },
+    {
+      "name": "IntermediateLANGUAGESPROFILE",
+      "label": "ORG"
+    },
+    {
+      "name": "2025 -  2029",
+      "label": "DATE"
+    },
+    {
+      "name": "Fauget StudioMarketing Manager & Specialist",
+      "label": "ORG"
+    },
+    {
+      "name": "2024 - 2025",
+      "label": "DATE"
+    },
+    {
+      "name": "20%",
+      "label": "PERCENT"
+    },
+    {
+      "name": "15%",
+      "label": "PERCENT"
+    },
+    {
+      "name": "the first year",
+      "label": "DATE"
+    },
+    {
+      "name": "25%",
+      "label": "PERCENT"
+    },
+    {
+      "name": "30%,enhancing",
+      "label": "CARDINAL"
+    }
+  ],
+  "skills": [
+    "git",
+    "css"
+  ],
+  "scores": [
+    {
+      "role": "Frontend Engineer",
+      "score": 0.2,
+      "matched_skills": [
+        "css"
+      ],
+      "required_skills": [
+        "javascript",
+        "react",
+        "angular",
+        "html",
+        "css"
+      ]
+    },
+    {
+      "role": "Data Scientist",
+      "score": 0.0,
+      "matched_skills": [],
+      "required_skills": [
+        "python",
+        "pandas",
+        "numpy",
+        "machine learning",
+        "sql",
+        "tensorflow",
+        "pytorch"
+      ]
+    },
+    {
+      "role": "Backend Engineer",
+      "score": 0.0,
+      "matched_skills": [],
+      "required_skills": [
+        "java",
+        "python",
+        "node",
+        "rest",
+        "sql",
+        "docker",
+        "kubernetes"
+      ]
+    },
+    {
+      "role": "DevOps Engineer",
+      "score": 0.0,
+      "matched_skills": [],
+      "required_skills": [
+        "aws",
+        "docker",
+        "kubernetes",
+        "linux",
+        "ci/cd",
+        "terraform"
+      ]
+    }
+  ]
+}

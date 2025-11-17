@@ -1,0 +1,16 @@
+{
+  "AWS": {
+    "ACCESS_KEY": "",
+    "SECRET_KEY": "",
+    "REGION": "us-east-1",
+    "USE_TEXTRACT": false
+  },
+  "GCP": {
+    "CREDENTIALS_JSON_PATH": "",
+    "USE_GCP_NLP": false
+  },
+  "APP": {
+    "UPLOAD_FOLDER": "data",
+    "ALLOWED_EXTENSIONS": ["pdf", "txt"]
+  }
+}

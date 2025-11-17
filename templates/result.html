@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Analysis Results — {{ parsed.filename }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Analysis Results</h1>
+
+      <h2>File</h2>
+      <p><strong>{{ parsed.filename }}</strong> — ID: {{ parsed.id }}</p>
+
+      <h2>Top Extracted Skills</h2>
+      {% if parsed.skills %}
+        <ul>
+          {% for s in parsed.skills %}
+            <li>{{ s }}</li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        <p>No skills found.</p>
+      {% endif %}
+
+      <h2>Role Fit Scores</h2>
+      <table>
+        <thead><tr><th>Role</th><th>Score</th><th>Matched Skills</th></tr></thead>
+        <tbody>
+          {% for r in parsed.scores %}
+            <tr>
+              <td>{{ r.role }}</td>
+              <td>{{ r.score }}</td>
+              <td>{{ r.matched_skills | join(", ") }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+
+      <h2>Entities (sample)</h2>
+      <ul>
+        {% for e in parsed.entities[:20] %}
+          <li>{{ e.name }}{% if e.label %} — {{ e.label }}{% endif %}</li>
+        {% endfor %}
+      </ul>
+
+      <h2>Text Snippet (first 2000 chars)</h2>
+      <pre>{{ parsed.text_snippet }}</pre>
+
+      <p><a href="{{ url_for('index') }}">Upload another resume</a></p>
+    </div>
+  </body>
+</html>

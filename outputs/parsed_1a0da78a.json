@@ -1,0 +1,520 @@
+{
+  "id": "1a0da78a",
+  "filename": "1a0da78a__sample-corporate-resume.pdf",
+  "text_snippet": "Ram Kumar \nG/14, Sunset Heights \n53 Juhu Tara Road \nMumbai -40049 \nMaharashtra \n\nshri.babuji@shriresume.com \n\nshri.babuji@shriresume.com \n\nLinkedin.com/in/shribabuji \n\nAbout Me \n\nMarketing and Sales Professional \n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapi-bus \ndiam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus \nsed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora \ntorquent per conubia nostra, per inceptos himenaeos. \n\nEducation \n\nMasters, Business Administration \nSymbiosis Institute of Management Studies \nAICTE & UGC Board \nPune, Maharashtra \n\nBachelor, Technology \nDeccan College of Engineering & Technology \nOsmania University Board \nHyderabad, Telangana \n\n10+2 \nDPS Bokaro \nCBSE Board \nNew Delhi, Delhi \n\nGraduated, July 2010 \nMarks 59% \nDivision 2 \n\nGraduated, July 2008 \nMarks 64% \nDivision 1 \n\nGraduated, July 2004 \nMarks 81% \nDivision 1 \n\nProfessional Qualifications and Affiliations \n\n• \n• \n• \n• \n\nLorem ipsum dolor sit amet, consectetuer adipiscing elit lorem ipsum dolor sit. \nLorem ipsum dolor sit amet, consectetuer adipiscing elit lorem ipsum dolor sit. \nLorem ipsum dolor sit amet, consectetuer adipiscing elit lorem ipsum dolor sit. \nLorem ipsum dolor sit amet, consectetuer adipiscing elit lorem ipsum dolor sit. \n\nCareer Highlights \n\nLorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum \nsociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies Lorem \nipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis \nnatoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. \n\n• \n• \n\nLorem ipsum dolor sit amet, consectetuer adipiscing elit lorem ipsum dolor sit. \nLorem ipsum dolor sit amet, consectetuer ad",
+  "entities": [
+    {
+      "name": "Sunset Heights",
+      "label": "GPE"
+    },
+    {
+      "name": "53",
+      "label": "CARDINAL"
+    },
+    {
+      "name": "Juhu Tara Road",
+      "label": "PERSON"
+    },
+    {
+      "name": "Mumbai",
+      "label": "GPE"
+    },
+    {
+      "name": "Maharashtra \n\nshri.babuji@shriresume.com \n\n",
+      "label": "ORG"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Integer nec",
+      "label": "PERSON"
+    },
+    {
+      "name": "Sed",
+      "label": "PERSON"
+    },
+    {
+      "name": "diam",
+      "label": "PRODUCT"
+    },
+    {
+      "name": "Sed",
+      "label": "PERSON"
+    },
+    {
+      "name": "Nulla",
+      "label": "PERSON"
+    },
+    {
+      "name": "nibh elementum",
+      "label": "ORG"
+    },
+    {
+      "name": "Duis",
+      "label": "PERSON"
+    },
+    {
+      "name": "nec",
+      "label": "ORG"
+    },
+    {
+      "name": "Mauris",
+      "label": "PRODUCT"
+    },
+    {
+      "name": "Business Administration \nSymbiosis Institute of Management Studies \nAICTE & UGC Board",
+      "label": "ORG"
+    },
+    {
+      "name": "Maharashtra \n\nBachelor",
+      "label": "ORG"
+    },
+    {
+      "name": "Deccan College of Engineering & Technology",
+      "label": "ORG"
+    },
+    {
+      "name": "Osmania University Board \nHyderabad",
+      "label": "ORG"
+    },
+    {
+      "name": "Telangana",
+      "label": "GPE"
+    },
+    {
+      "name": "10",
+      "label": "CARDINAL"
+    },
+    {
+      "name": "Bokaro \nCBSE Board",
+      "label": "ORG"
+    },
+    {
+      "name": "New Delhi",
+      "label": "GPE"
+    },
+    {
+      "name": "Delhi \n\nGraduated",
+      "label": "GPE"
+    },
+    {
+      "name": "July 2010",
+      "label": "DATE"
+    },
+    {
+      "name": "Marks",
+      "label": "ORG"
+    },
+    {
+      "name": "59%",
+      "label": "PERCENT"
+    },
+    {
+      "name": "Division 2 \n\nGraduated",
+      "label": "ORG"
+    },
+    {
+      "name": "July 2008",
+      "label": "DATE"
+    },
+    {
+      "name": "Marks",
+      "label": "ORG"
+    },
+    {
+      "name": "64%",
+      "label": "PERCENT"
+    },
+    {
+      "name": "Division 1 \n\nGraduated",
+      "label": "ORG"
+    },
+    {
+      "name": "July 2004",
+      "label": "DATE"
+    },
+    {
+      "name": "Marks",
+      "label": "ORG"
+    },
+    {
+      "name": "81%",
+      "label": "PERCENT"
+    },
+    {
+      "name": "Division 1 \n\nProfessional Qualifications and Affiliations \n\n• \n• \n• \n• \n\nLorem",
+      "label": "ORG"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "quam felis",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Nulla",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Integer",
+      "label": "PRODUCT"
+    },
+    {
+      "name": "nec",
+      "label": "ORG"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Ipsum",
+      "label": "ORG"
+    },
+    {
+      "name": "April 2014",
+      "label": "DATE"
+    },
+    {
+      "name": "West Bangal",
+      "label": "GPE"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "quam felis",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "October 2011",
+      "label": "DATE"
+    },
+    {
+      "name": "March 2014",
+      "label": "DATE"
+    },
+    {
+      "name": "Global Pvt Ltd",
+      "label": "ORG"
+    },
+    {
+      "name": "Delhi-NCR",
+      "label": "ORG"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "quam felis",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "August 2009",
+      "label": "DATE"
+    },
+    {
+      "name": "October 2011",
+      "label": "DATE"
+    },
+    {
+      "name": "Tamcoj Technologies",
+      "label": "ORG"
+    },
+    {
+      "name": "Maharashtra \n\n",
+      "label": "ORG"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "quam felis",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Aenean",
+      "label": "NORP"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "2010",
+      "label": "DATE"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Lorem",
+      "label": "PERSON"
+    },
+    {
+      "name": "Abhijeet Kumar",
+      "label": "PERSON"
+    },
+    {
+      "name": "October 28, 1982",
+      "label": "DATE"
+    },
+    {
+      "name": "Single",
+      "label": "GPE"
+    },
+    {
+      "name": "Indian",
+      "label": "NORP"
+    },
+    {
+      "name": "Ram Kumar",
+      "label": "PERSON"
+    },
+    {
+      "name": "Ram Kumar",
+      "label": "PERSON"
+    },
+    {
+      "name": "Mumbai",
+      "label": "GPE"
+    },
+    {
+      "name": "Maharashtra \nMarch 1, 2015",
+      "label": "ORG"
+    }
+  ],
+  "skills": [
+    "git",
+    "rest"
+  ],
+  "scores": [
+    {
+      "role": "Backend Engineer",
+      "score": 0.143,
+      "matched_skills": [
+        "rest"
+      ],
+      "required_skills": [
+        "java",
+        "python",
+        "node",
+        "rest",
+        "sql",
+        "docker",
+        "kubernetes"
+      ]
+    },
+    {
+      "role": "Data Scientist",
+      "score": 0.0,
+      "matched_skills": [],
+      "required_skills": [
+        "python",
+        "pandas",
+        "numpy",
+        "machine learning",
+        "sql",
+        "tensorflow",
+        "pytorch"
+      ]
+    },
+    {
+      "role": "Frontend Engineer",
+      "score": 0.0,
+      "matched_skills": [],
+      "required_skills": [
+        "javascript",
+        "react",
+        "angular",
+        "html",
+        "css"
+      ]
+    },
+    {
+      "role": "DevOps Engineer",
+      "score": 0.0,
+      "matched_skills": [],
+      "required_skills": [
+        "aws",
+        "docker",
+        "kubernetes",
+        "linux",
+        "ci/cd",
+        "terraform"
+      ]
+    }
+  ]
+}
